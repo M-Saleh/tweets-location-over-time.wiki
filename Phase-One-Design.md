@@ -1,5 +1,5 @@
-* Input : list of keywords.
-* Output: records for tweets location and date in a schema : id, latitude, longitude, dateTime.
+* ### Input : list of keywords.
+* ### Output: records for tweets location and date in a schema : id, latitude, longitude, dateTime.
 * This output will be used by visualization tool to animate tweets location by dateTime (as a time-series).
 
 # Phase One Design
